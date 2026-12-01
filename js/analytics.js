@@ -41,12 +41,24 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 4. Envío de formularios (listo para futuras landing pages)
-    document.querySelectorAll('form').forEach((formulario) => {
-        formulario.addEventListener('submit', () => {
+    // 4. Clics a Enviar Email
+    document.querySelectorAll('a[href^="mailto:"]').forEach((enlace) => {
+        enlace.addEventListener('click', () => {
             window.dataLayer.push({
-                event: 'envio_formulario',
-                id_formulario: formulario.id || 'formulario_contacto'
+                event: 'contacto_email',
+                metodo_contacto: 'email',
+                correo_destino: enlace.getAttribute('href').replace('mailto:', '')
+            });
+        });
+    });
+
+    // 5. Clics a LinkedIn
+    document.querySelectorAll('a[href*="linkedin.com"]').forEach((enlace) => {
+        enlace.addEventListener('click', () => {
+            window.dataLayer.push({
+                event: 'contacto_linkedin',
+                metodo_contacto: 'linkedin',
+                url_destino: enlace.getAttribute('href')
             });
         });
     });
