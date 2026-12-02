@@ -68,6 +68,49 @@ body {
     transform: translateY(-2px);
 }
 
+.btn-contacto {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-contacto.whatsapp {
+    background-color: #25D366;
+    border-color: #25D366;
+    color: #ffffff;
+}
+
+.btn-contacto.whatsapp:hover {
+    background-color: #1ebe5d;
+    border-color: #1ebe5d;
+    color: #ffffff;
+}
+
+.btn-contacto.linkedin {
+    background-color: #0A66C2;
+    border-color: #0A66C2;
+    color: #ffffff;
+    gap: 3px;
+}
+
+.btn-contacto.linkedin:hover {
+    background-color: #084e96;
+    border-color: #084e96;
+    color: #ffffff;
+}
+
+.btn-contacto.linkedin .badge-in {
+    display: inline-block;
+    background-color: #ffffff !important;
+    color: #0A66C2 !important;
+    font-weight: 800;
+    font-size: 0.85rem;
+    line-height: 1;
+    padding: 2px 4px;
+    border-radius: 3px;
+    letter-spacing: -0.5px;
+}
+
 .copyright {
     color: #aaa;
     font-size: 0.85rem;
